@@ -34,7 +34,8 @@ public class Ejemplo011 {
         
         int tamanio = arreglo1.length;
         /*
-        El ".length" hace que le de el valor del arreglo a la variable
+        El ".length" hace que le de el valor del arreglo a la variable,
+        en si le da el numero de elementos a la variable
         */
         System.out.printf("%d\n", tamanio);
     }
