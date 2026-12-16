@@ -16,10 +16,9 @@ public class Ejemplo042 {
      */
     public static void main(String[] args) {
         // Declarar y generar arreglos en Java
-        
+
         // arreglo de tipo entero
         // int[] arreglo1 = new int[5];
-        
         int suma = 0;
         double promedio = 0;
         int[] arreglo1 = {1000, 1, 2, 2000, 300};
@@ -28,24 +27,24 @@ public class Ejemplo042 {
         // arreglo1[2] = 1000;
         for (int i = 0; i < arreglo1.length; i++) {
             suma = suma + arreglo1[i];
-            
+
             acumulador = String.format("%sSubíndice o Índice %d, "
-                    + "con valor %d\n", 
-                    acumulador,i, arreglo1[i]);
+                    + "con valor %d\n",
+                    acumulador, i, arreglo1[i]);
         }
-        promedio = (double)suma / arreglo1.length;
+        promedio = (double) suma / arreglo1.length;
         /*
         El (double)nos ayuda para cambiar el tipo de la variable, segun lo que 
-        se necesita para presentar o usar        */
-        acumulador = String.format("%sLa suma total es: %d\n", 
+        se necesita para presentar o usar  */
+        acumulador = String.format("%sLa suma total es: %d\n",
                 acumulador, suma);
-        
-        acumulador = String.format("%sEl promedio es total es: %.2f\n", 
+
+        acumulador = String.format("%sEl promedio es total es: %.2f\n",
                 acumulador, promedio);
-        
-        System.out.printf("%s\n", 
+
+        System.out.printf("%s\n",
                 acumulador);
-        
+
     }
 
 }
