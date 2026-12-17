@@ -45,7 +45,7 @@ public class Ejemplo111 {
         for (int i = 0; i < promediosMateria1.length; i++) {
 
             mensajeFinal = String.format("%sEstudiante:%s - promedio final: "
-                    + "%.4f\n",
+                    + "%.2f\n",
                     mensajeFinal,
                     estudiantes[i],
                     promediosFinales[i]);

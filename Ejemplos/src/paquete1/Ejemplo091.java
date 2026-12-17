@@ -31,7 +31,7 @@ public class Ejemplo091 {
         // y presentar los valore de las posiciones
 
         for (int i = 0; i < promedios.length; i++) { // estudiantes.length 
-            mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f\n - "
+            mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f\n  "
                     + "carrera: %s - ciclo:%s\n",
                     mensajeFinal,
                     estudiantes[i].toUpperCase(),
